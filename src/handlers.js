@@ -1,6 +1,6 @@
 //Application logic
 
-import { addList, deleteList, doneList, editList } from "./list.js";
+import { addList, deleteList, doneList, editList, updateTaskTotal } from "./list.js";
 import { listGroup } from "./selector.js";
 
 
@@ -45,7 +45,9 @@ export const deleteAllHandler=()=>{
         const allList=listGroup.querySelectorAll(".list");
     allList.forEach((list)=>{
         list.remove();
+        
     });
+     updateTaskTotal();
     }
 }
 export const doneAllHandler=()=>{
